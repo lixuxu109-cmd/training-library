@@ -11,6 +11,10 @@
 - [傍晚运动与睡眠：2026 年系统综述与荟萃分析中文整理](sleep/evening-exercise-sleep-meta-analysis-2026.md)
   — Jiao M 等，_Behavioral Sleep Medicine_，2026（online ahead of print），DOI [10.1080/15402002.2026.2775485](https://doi.org/10.1080/15402002.2026.2775485)，PMID 43196447。22 项研究：急性傍晚运动提高睡眠效率与 N2、减少 N1；入睡后清醒（WASO）与运动结束到入睡的间隔相关。
 
+
+- [睡前温水淋浴与入睡：2019 年系统综述与荟萃分析中文整理](sleep/warm-shower-sleep-meta-analysis-2019.md)
+  — Haghayegh S 等，_Sleep Medicine Reviews_，2019，DOI 10.1016/j.smrv.2019.04.008，PMID 31102877。17 项研究入选、13 项进荟萃分析：40-42.5°C 温水淋浴/泡澡在睡前 1-2 小时、约 10 分钟，显著缩短入睡潜伏期。
+
 ## 收录原则
 
 1. **一研究一文件**：中文整理放在对应主题目录下，文件名含主题与年份。
